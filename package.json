@@ -13,7 +13,7 @@
 		"test": "node --test test/*.test.js"
 	},
 	"dependencies": {
-		"@anthropic-ai/sdk": "^0.129.0",
+		"@anthropic-ai/sdk": "^1.21.0",
 		"@pump-fun/pump-sdk": "^4.3.1",
 		"@pump-fun/pump-swap-sdk": "^2.2.0",
 		"@solana/spl-token": "^0.4.15",
