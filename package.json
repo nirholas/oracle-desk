@@ -13,8 +13,8 @@
 		"test": "node --test test/*.test.js"
 	},
 	"dependencies": {
-		"@anthropic-ai/sdk": "^1.21.0",
-		"@pump-fun/pump-sdk": "^4.3.1",
+		"@anthropic-ai/sdk": "^1.25.0",
+		"@pump-fun/pump-sdk": "^4.3.2",
 		"@pump-fun/pump-swap-sdk": "^2.2.0",
 		"@solana/spl-token": "^0.4.15",
 		"@solana/web3.js": "^1.99.0",
@@ -22,7 +22,7 @@
 		"bn.js": "^5.2.5",
 		"bs58": "^6.0.0",
 		"eventsource": "^5.1.7",
-		"ws": "^8.23.2"
+		"ws": "^8.23.4"
 	},
 	"engines": {
 		"node": "^22.20.0 || >=24.5.0"
